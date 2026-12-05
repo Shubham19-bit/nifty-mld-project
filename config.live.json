@@ -1,0 +1,11 @@
+{
+  "market": {
+    "gsec_yield_3y": 0.0694,
+    "issuer_spread": 0.015,
+    "implied_vol": 0.14,
+    "dividend_yield": 0.0132,
+    "equity_risk_premium": 0.05,
+    "fd_rate": 0.063,
+    "etf_expense_ratio": 0.0005
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "market": {
+    "gsec_yield_3y": 0.065,
+    "issuer_spread": 0.02,
+    "implied_vol": 0.16,
+    "dividend_yield": 0.013,
+    "equity_risk_premium": 0.05,
+    "fd_rate": 0.07,
+    "etf_expense_ratio": 0.0005
+  },
+  "product": {
+    "tenor_years": 3.0,
+    "issuer_margin": 0.02,
+    "capital_protection": 1.0,
+    "strike_moneyness": 1.0
+  },
+  "client": {
+    "investment": 1000000.0,
+    "slab_rate": 0.3,
+    "ltcg_rate": 0.125,
+    "ltcg_exemption": 125000.0
+  },
+  "credit": {
+    "recovery_rate": 0.4
+  },
+  "sim": {
+    "n_paths": 200000,
+    "seed": 42,
+    "antithetic": true,
+    "chunk_size": 500000,
+    "confidence": 0.95
+  }
+}
